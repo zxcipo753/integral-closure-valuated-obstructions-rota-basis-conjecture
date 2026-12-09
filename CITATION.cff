@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "Please cite the preprint using the preferred citation below."
+title: "Integral closure and valuated obstructions for Rota's basis conjecture"
+version: "1.0.0"
+date-released: "2026-12-09"
+repository-code: "https://github.com/zxcipo753/integral-closure-valuated-obstructions-rota-basis-conjecture"
+authors:
+  - given-names: Peiwei
+    family-names: Wu
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - given-names: Qian
+    family-names: Peng
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+contact:
+  - given-names: Qian
+    family-names: Peng
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+keywords:
+  - "Rota's basis conjecture"
+  - valuated matroids
+  - integral closure
+  - transversal bases
+  - determinants
+  - "05B35"
+  - "13B22"
+  - "15A15"
+  - "14T15"
+license:
+  - CC-BY-4.0
+  - MIT
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: "Integral closure and valuated obstructions for Rota's basis conjecture"
+  authors:
+    - given-names: Peiwei
+      family-names: Wu
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+    - given-names: Qian
+      family-names: Peng
+      email: qianpeng@student.unimelb.edu.au
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+  version: "1.0.0"
+  year: 2026
+  date-released: "2026-12-09"
+  url: "https://github.com/zxcipo753/integral-closure-valuated-obstructions-rota-basis-conjecture/releases/tag/v1.0.0"
